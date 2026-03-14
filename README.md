@@ -12,7 +12,7 @@
   <a href="mailto:himanshumaini22@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-green?style=for-the-badge&logo=gmail"></a>
 </p>
 
-## 🚀 About Me 
+## About Me 
 I'm a data analyst passionate about helping businesses understand their data. I enjoy transforming complex datasets into clear stories and actionable insights.
 
 My focus is on building dashboards that are easy to use and unnderstand, automating repetitive tasks, and creating models that help businesses plan for the future.
